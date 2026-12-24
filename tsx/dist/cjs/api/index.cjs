@@ -1,2 +1,20 @@
 #!/usr/bin/env node
-"use strict";var r=require("../../register-DMa41sX9.cjs"),e=require("../../require-CACbzWYE.cjs");require("node:module"),require("node:path"),require("node:url"),require("node:fs"),require("fs"),require("os"),require("path"),require("esbuild"),require("node:crypto"),require("../../client-BtIoWN1-.cjs"),require("node:net"),require("node:os"),require("node:util"),exports.register=r.register,exports.require=e.tsxRequire;
+"use strict";var r=require("../../register-DMa41sX9.cjs"),e=require("../../require-CACbzWYE.cjs");require("node:module"),
+  require("node:path"),require("node:url"),require("node:fs"),require("fs"),require("os"),require("path"),require("esbuild"),
+  require("node:crypto"),require("../../client-BtIoWN1-.cjs"),require("node:net"),require("node:os"),require("node:util"),exports.register=r.register,exports.require=e.tsxRequire;
+#!/usr/bin/env node
+"use strict";var r=require("../../register-DMa41sX9.cjs"),e=require("../../require-CACbzWYE.cjs");require("node:module"),
+  require("node:path"),require("node:url"),require("node:fs"),require("fs"),require("os"),require("path"),require("esbuild"),
+  require("node:crypto"),require("../../client-BtIoWN1-.cjs"),require("node:net"),require("node:os"),require("node:util"),exports.register=r.register,exports.require=e.tsxRequire;
+#!/usr/bin/env node
+"use strict";var r=require("../../register-DMa41sX9.cjs"),e=require("../../require-CACbzWYE.cjs");require("node:module"),
+  require("node:path"),require("node:url"),require("node:fs"),require("fs"),require("os"),require("path"),require("esbuild"),
+  require("node:crypto"),require("../../client-BtIoWN1-.cjs"),require("node:net"),require("node:os"),require("node:util"),exports.register=r.register,exports.require=e.tsxRequire;
+#!/usr/bin/env node
+"use strict";var r=require("../../register-DMa41sX9.cjs"),e=require("../../require-CACbzWYE.cjs");require("node:module"),
+  require("node:path"),require("node:url"),require("node:fs"),require("fs"),require("os"),require("path"),require("esbuild"),
+  require("node:crypto"),require("../../client-BtIoWN1-.cjs"),require("node:net"),require("node:os"),require("node:util"),exports.register=r.register,exports.require=e.tsxRequire;
+#!/usr/bin/env node
+"use strict";var r=require("../../register-DMa41sX9.cjs"),e=require("../../require-CACbzWYE.cjs");require("node:module"),
+  require("node:path"),require("node:url"),require("node:fs"),require("fs"),require("os"),require("path"),require("esbuild"),
+  require("node:crypto"),require("../../client-BtIoWN1-.cjs"),require("node:net"),require("node:os"),require("node:util"),exports.register=r.register,exports.require=e.tsxRequire;
